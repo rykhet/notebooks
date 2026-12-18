@@ -6,7 +6,7 @@ Kaggle account, for a computer without a usable graphics card or one that is too
 
 | Notebook | What it does |
 |---|---|
-| `colab.ipynb`, `kaggle.ipynb` | On the AI Detector page, click **Use a free cloud GPU**: the notebook opens, you press Run, and the page shows the setup and connects by itself (about 2 minutes). You upload nothing to the notebook. |
+| `colab.ipynb`, `kaggle.ipynb` | On the AI Detector page, click **Use a free cloud GPU**: the notebook opens, you press Run and enter the code it shows on the page (on Colab it usually connects by itself), and the page shows the setup and connects (about 2 minutes). You upload nothing to the notebook. |
 
 **Read this first.** The rules for free notebooks do not allow using a notebook as the engine of another website
 or through a tunnel (Colab's FAQ; Kaggle's rules are similar). These notebooks do that, so the session may be
