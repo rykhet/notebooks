@@ -6,7 +6,7 @@ Coder), on the free GPU of your own Google Colab or Kaggle account: no strong co
 
 | Notebook | What it does |
 |---|---|
-| `colab.ipynb`, `kaggle.ipynb` | In the agent, click the AI button, then **A free cloud GPU**: the notebook opens, you press Run, and the agent shows the setup and connects by itself (about 5 minutes the first time). You upload nothing to the notebook. |
+| `colab.ipynb`, `kaggle.ipynb` | In the agent, click the AI button, then **A free cloud GPU**: the notebook opens, you press Run and enter the code it shows in the agent, and the agent shows the setup and connects by itself (about 5 minutes the first time). You upload nothing to the notebook. |
 
 On Kaggle, turn **Internet** on in the notebook's Settings first: Kaggle keeps it off until your account has a verified
 phone number (once, under [kaggle.com/settings](https://www.kaggle.com/settings)).
