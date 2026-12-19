@@ -6,10 +6,11 @@ Coder), on the free GPU of your own Google Colab or Kaggle account: no strong co
 
 | Notebook | What it does |
 |---|---|
-| `colab.ipynb`, `kaggle.ipynb` | In the agent, click the AI button, then **A free cloud GPU**: the notebook opens, you press Run and enter the code it shows in the agent, and the agent shows the setup and connects by itself (about 5 minutes the first time). You upload nothing to the notebook. |
+| `colab.ipynb`, `kaggle.ipynb` | In the agent, click the AI button, then **A free cloud GPU**: the notebook opens, you press Run (on Kaggle: Run All) and enter the code it shows in the agent, and the agent shows the setup and connects by itself (about 5 minutes the first time). You upload nothing to the notebook. |
 
-On Kaggle, turn **Internet** on in the notebook's Settings first: Kaggle keeps it off until your account has a verified
-phone number (once, under [kaggle.com/settings](https://www.kaggle.com/settings)).
+On Kaggle, first open the notebook's **Settings** menu at the top: **Accelerator > GPU T4 x2**, and **Turn on internet**
+(it stays off until your account has a verified phone number, once, under
+[kaggle.com/settings](https://www.kaggle.com/settings)). Then press **Run All**, the double arrow at the top.
 
 The notebook downloads Ollama and the model straight from where they are published and opens a free Cloudflare
 tunnel with a random key that only your coding agent tab gets. Your code and prompts go from your browser to your
