@@ -5,7 +5,7 @@ narrated talk video. They let the app use the free GPU of your own Google Colab 
 
 | Notebook | What it does |
 |---|---|
-| `colab.ipynb`, `kaggle.ipynb` | In the app, click **Use a free Google GPU**: the notebook opens, you press Run, and the app shows the install and connects by itself. You upload nothing to the notebook. |
+| `colab.ipynb`, `kaggle.ipynb` | In the app, click **Use a free Google GPU**: the notebook opens, you press Run (on Kaggle: Run All), type the code it shows into the app, and the app shows the install and connects by itself. You upload nothing to the notebook. |
 
 **Read this first.** The rules for free notebooks do not allow using a notebook as the engine of another website
 or through a tunnel (Colab's FAQ; Kaggle's rules are similar). These notebooks do that, so the session may be
