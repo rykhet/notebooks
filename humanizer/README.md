@@ -6,13 +6,13 @@ Kaggle account, for computers with no graphics card or a slow one.
 
 | Notebook | What it does |
 |---|---|
-| `colab.ipynb`, `kaggle.ipynb` | On the Humanizer page, click the GPU badge and choose **A free GPU in your own Colab or Kaggle**: the notebook opens, you press Run, and the page shows the install and connects by itself. You paste nothing into the notebook. |
+| `colab.ipynb`, `kaggle.ipynb` | On the Humanizer page, click the GPU badge and choose **A free GPU in your own Colab or Kaggle**: the notebook opens, you press Run (on Kaggle, **Run All** at the top), and the page shows the install and connects by itself. If the notebook shows a 6-character code, enter it on the page. You paste nothing into the notebook. |
 
 **Your text stays private.** It goes from your browser to your own notebook only (through a free Cloudflare tunnel),
 never to humanizer.rykhet.com.
 
 The notebook holds one short cell: it runs a script from humanizer.rykhet.com, or says plainly why it cannot (on Kaggle,
-usually Internet switched off in Settings). The Rykhet rewriting model comes encrypted
+usually Internet switched off in the Settings menu). The Rykhet rewriting model comes encrypted
 from humanizer.rykhet.com and is unlocked in the notebook's memory with the key your signed-in Humanizer page hands
 over (a free Rykhet account). The AI detector and the meaning-check model come from Hugging Face.
 
